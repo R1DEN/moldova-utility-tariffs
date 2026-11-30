@@ -18,25 +18,44 @@
    "vat_rate": 0.0,
    "current": {
     "decision": {
-     "number": "222/2026",
-     "date": "2026-03-31",
+     "number": "738/2026",
+     "date": "2026-11-25",
      "legis_doc_id": 153764,
      "url": "https://www.legis.md/cautare/getResults?doc_id=153764&lang=ro",
-     "effective_from": "2026-04-02",
-     "note": "In force from publication in Monitorul Oficial; repeals 459/2025."
+     "effective_from": null
     },
     "price": {
-     "flat": 3.56,
-     "day": 3.75,
-     "night": 2.94
+     "flat": 4.58,
+     "day": 4.77,
+     "night": 3.96
     },
     "price_final": {
-     "flat": 3.56,
-     "day": 3.75,
-     "night": 2.94
+     "flat": 4.58,
+     "day": 4.77,
+     "night": 3.96
     }
    },
    "entries": [
+    {
+     "decision": {
+      "number": "738/2026",
+      "date": "2026-11-25",
+      "legis_doc_id": 153764,
+      "url": "https://www.legis.md/cautare/getResults?doc_id=153764&lang=ro",
+      "effective_from": null
+     },
+     "price": {
+      "flat": 4.58,
+      "day": 4.77,
+      "night": 3.96
+     },
+     "first_seen": "2026-11-30",
+     "price_final": {
+      "flat": 4.58,
+      "day": 4.77,
+      "night": 3.96
+     }
+    },
     {
      "decision": {
       "number": "222/2026",
@@ -67,24 +86,44 @@
    "vat_rate": 0.0,
    "current": {
     "decision": {
-     "number": "224/2026",
-     "date": "2026-03-31",
-     "legis_doc_id": 153766,
-     "url": "https://www.legis.md/cautare/getResults?doc_id=153766&lang=ro",
+     "number": "737/2026",
+     "date": "2026-11-25",
+     "legis_doc_id": null,
+     "url": null,
      "effective_from": null
     },
     "price": {
-     "flat": 3.95,
-     "day": 4.11,
-     "night": 3.43
+     "flat": 4.99,
+     "day": 5.15,
+     "night": 4.47
     },
     "price_final": {
-     "flat": 3.95,
-     "day": 4.11,
-     "night": 3.43
+     "flat": 4.99,
+     "day": 5.15,
+     "night": 4.47
     }
    },
    "entries": [
+    {
+     "decision": {
+      "number": "737/2026",
+      "date": "2026-11-25",
+      "legis_doc_id": null,
+      "url": null,
+      "effective_from": null
+     },
+     "price": {
+      "flat": 4.99,
+      "day": 5.15,
+      "night": 4.47
+     },
+     "first_seen": "2026-11-30",
+     "price_final": {
+      "flat": 4.99,
+      "day": 5.15,
+      "night": 4.47
+     }
+    },
     {
      "decision": {
       "number": "224/2026",
