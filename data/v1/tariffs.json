@@ -20,8 +20,8 @@
     "decision": {
      "number": "738/2026",
      "date": "2026-11-25",
-     "legis_doc_id": 153764,
-     "url": "https://www.legis.md/cautare/getResults?doc_id=153764&lang=ro",
+     "legis_doc_id": 157480,
+     "url": "https://www.legis.md/cautare/getResults?doc_id=157480&lang=ro",
      "effective_from": null
     },
     "price": {
@@ -40,8 +40,8 @@
      "decision": {
       "number": "738/2026",
       "date": "2026-11-25",
-      "legis_doc_id": 153764,
-      "url": "https://www.legis.md/cautare/getResults?doc_id=153764&lang=ro",
+      "legis_doc_id": 157480,
+      "url": "https://www.legis.md/cautare/getResults?doc_id=157480&lang=ro",
       "effective_from": null
      },
      "price": {
@@ -88,8 +88,8 @@
     "decision": {
      "number": "737/2026",
      "date": "2026-11-25",
-     "legis_doc_id": null,
-     "url": null,
+     "legis_doc_id": 157479,
+     "url": "https://www.legis.md/cautare/getResults?doc_id=157479&lang=ro",
      "effective_from": null
     },
     "price": {
@@ -108,8 +108,8 @@
      "decision": {
       "number": "737/2026",
       "date": "2026-11-25",
-      "legis_doc_id": null,
-      "url": null,
+      "legis_doc_id": 157479,
+      "url": "https://www.legis.md/cautare/getResults?doc_id=157479&lang=ro",
       "effective_from": null
      },
      "price": {
@@ -544,15 +544,26 @@
    "vat_rate": 0.0,
    "current": {
     "price": {
-     "water": 27.24,
-     "sewerage": 27.97
+     "water": 28.37,
+     "sewerage": 28.07
     },
     "price_final": {
-     "water": 27.24,
-     "sewerage": 27.97
+     "water": 28.37,
+     "sewerage": 28.07
     }
    },
    "entries": [
+    {
+     "price": {
+      "water": 28.37,
+      "sewerage": 28.07
+     },
+     "first_seen": "2026-12-02",
+     "price_final": {
+      "water": 28.37,
+      "sewerage": 28.07
+     }
+    },
     {
      "price": {
       "water": 27.24,
