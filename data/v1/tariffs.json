@@ -986,15 +986,26 @@
    "vat_rate": 0.0,
    "current": {
     "price": {
-     "technical_water": 26.3,
-     "sewerage": 16.2
+     "technical_water": 25.33,
+     "sewerage": 17.01
     },
     "price_final": {
-     "technical_water": 26.3,
-     "sewerage": 16.2
+     "technical_water": 25.33,
+     "sewerage": 17.01
     }
    },
    "entries": [
+    {
+     "price": {
+      "technical_water": 25.33,
+      "sewerage": 17.01
+     },
+     "first_seen": "2026-12-15",
+     "price_final": {
+      "technical_water": 25.33,
+      "sewerage": 17.01
+     }
+    },
     {
      "price": {
       "technical_water": 26.3,
