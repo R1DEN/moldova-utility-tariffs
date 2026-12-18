@@ -42,14 +42,19 @@ PAGES = {
 
 def fetch(url: str) -> str:
     last = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "ro"})
             with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8")
+                body = r.read().decode("utf-8")
+            # ANRE sometimes answers 200 with an error/placeholder page (no table)
+            if "<table" not in body.lower():
+                raise RuntimeError(f"no <table> in response ({len(body)} bytes): {body[:200]!r}")
+            return body
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(5 * (attempt + 1))
+            print(f"fetch attempt {attempt + 1} failed for {url}: {e}", file=sys.stderr)
+            time.sleep(10 * (attempt + 1))
     raise RuntimeError(f"fetch failed: {url}: {last}")
 
 
