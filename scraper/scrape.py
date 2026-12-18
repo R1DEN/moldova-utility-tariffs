@@ -31,7 +31,24 @@ NEW_DECISIONS = ROOT / "new_decisions.txt"
 
 SCHEMA_VERSION = 1
 HISTORY_KEEP = 5  # entries per series, newest first
-USER_AGENT = "moldova-utility-tariffs/0.1 (+https://github.com/R1DEN/moldova-utility-tariffs)"
+# ANRE's bot protection serves a JS challenge to non-browser clients, so send
+# browser-like headers (no cookies; no Accept-Encoding since urllib won't decompress).
+HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9,ro;q=0.8",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache",
+    "Priority": "u=0, i",
+    "Sec-CH-UA": '"Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"',
+    "Sec-CH-UA-Mobile": "?0",
+    "Sec-CH-UA-Platform": '"macOS"',
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
+    "Upgrade-Insecure-Requests": "1",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+}
 
 PAGES = {
     "electricity": "https://anre.md/energie-electrica-3-290",
@@ -44,7 +61,7 @@ def fetch(url: str) -> str:
     last = None
     for attempt in range(4):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "ro"})
+            req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read().decode("utf-8")
             # ANRE sometimes answers 200 with an error/placeholder page (no table)
