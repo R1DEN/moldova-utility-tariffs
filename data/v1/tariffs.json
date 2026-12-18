@@ -22,7 +22,8 @@
      "date": "2026-11-25",
      "legis_doc_id": 157480,
      "url": "https://www.legis.md/cautare/getResults?doc_id=157480&lang=ro",
-     "effective_from": null
+     "effective_from": "2026-11-27",
+     "note": "Premier Energy universal service; in force from publication in MO 606-609 on 27.11.2026."
     },
     "price": {
      "flat": 4.58,
@@ -42,7 +43,8 @@
       "date": "2026-11-25",
       "legis_doc_id": 157480,
       "url": "https://www.legis.md/cautare/getResults?doc_id=157480&lang=ro",
-      "effective_from": null
+      "effective_from": "2026-11-27",
+      "note": "Premier Energy universal service; in force from publication in MO 606-609 on 27.11.2026."
      },
      "price": {
       "flat": 4.58,
@@ -90,7 +92,8 @@
      "date": "2026-11-25",
      "legis_doc_id": 157479,
      "url": "https://www.legis.md/cautare/getResults?doc_id=157479&lang=ro",
-     "effective_from": null
+     "effective_from": "2026-11-27",
+     "note": "FEE-Nord universal service; published MO 606-609 on 27.11.2026; replaces 224/2026."
     },
     "price": {
      "flat": 4.99,
@@ -110,7 +113,8 @@
       "date": "2026-11-25",
       "legis_doc_id": 157479,
       "url": "https://www.legis.md/cautare/getResults?doc_id=157479&lang=ro",
-      "effective_from": null
+      "effective_from": "2026-11-27",
+      "note": "FEE-Nord universal service; published MO 606-609 on 27.11.2026; replaces 224/2026."
      },
      "price": {
       "flat": 4.99,
